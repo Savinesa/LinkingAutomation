@@ -1,0 +1,5 @@
+
+Lambda Dependencies:
+- selenium: Install via Lambda layer or container
+- boto3: Available by default in Lambda runtime
+        

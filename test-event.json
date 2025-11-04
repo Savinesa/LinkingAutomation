@@ -1,0 +1,7 @@
+{
+  "Records": [
+    {
+      "body": "{\"AuthUrl\":\"https://link.enode.com/eyJlbnYiOiJwcm9kdWN0aW9uIiwibGlua1N0YXRlIjoiTUdZeVpXWTVPVGN0WkdSaFlTMDBaVE14TFdJNE16TXRNVFEzWlRJNU9URmpOMkZpUUdRMlltUTNaVGRpTFRKbE5EZ3ROR1F5TnkxaVpHSXpMV0kxTnpGa01tTTVaR0V6WWpvNU9XWm1PV0kwWmpSaU1qQmpNMkV3WVRVNU5qTm1NemsyT0RjMk1qQTRPRFJtWWpSallqZG1OMk14TVdKaU5Ua3hNamhrT1JKa05qWTVaV0UxWXpWbCIsInJlZGlyZWN0VXJpIjoiaHR0cHM6Ly9udXdhdHQuaW8iLCJjbGllbnROYW1lIjoiTnV3YXR0IFByb2QiLCJjb2xvclNjaGVtZSI6InN5c3RlbSIsImxhbmd1YWdlIjoiZW4tVVMiLCJhcGlCYXNlVXJsIjoiaHR0cHM6Ly9lbm9kZS1hcGkucHJvZHVjdGlvbi5lbm9kZS5pbyIsImRpc3BsYXlNb2RlIjoiYnJvd3NlciJ9\",\"EnodeEmail\":\"testemail@gmail.com\",\"EnodePassword\":\"testpwfornow\",\"Brand\":\"deye\",\"Subbrand\":\"solarman\"}"
+    }
+  ]
+}
